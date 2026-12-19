@@ -3,6 +3,6 @@
   <p class="eyebrow">erro 404</p>
   <h1>Esta página foi bloqueada pela política de DLP.</h1>
   <p class="lead">Brincadeira — ela só não existe (ou mudou de endereço).</p>
-  <p><a class="btn btn-primary" href="{{ "/" | relURL }}">Voltar ao início</a> <a class="btn" href="{{ "artigos/" | relURL }}">Ver artigos</a></p>
+  <p><a class="btn btn-primary" href="{{ .Site.Home.RelPermalink }}">Voltar ao início</a> <a class="btn" href="{{ "artigos/" | relURL }}">Ver artigos</a></p>
 </section>
 {{ end }}
