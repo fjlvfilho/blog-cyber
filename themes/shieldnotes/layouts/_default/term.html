@@ -1,0 +1,10 @@
+{{ define "main" }}
+<header class="page-head">
+  <p class="eyebrow">{{ .Data.Singular | title }}</p>
+  <h1>{{ .Title }}</h1>
+</header>
+<div class="card-grid">
+  {{ range .Paginator.Pages }}{{ partial "post-card.html" . }}{{ end }}
+</div>
+{{ template "_internal/pagination.html" . }}
+{{ end }}

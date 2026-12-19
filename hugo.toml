@@ -1,0 +1,88 @@
+# ============================================================
+# Francisco Jair Lobo — blog de cyber e proteção de dados
+# Edite título, descrição, autor e links nesta seção.
+# ============================================================
+
+# baseURL configurada para o usuário fjlvfilho.
+# - Site de projeto (recomendado para começar):
+#   repositório "blog-cyber"  -> https://fjlvfilho.github.io/blog-cyber/ (configuração atual)
+# - Site de usuário:
+#   repositório "fjlvfilho.github.io" -> https://fjlvfilho.github.io/
+# O workflow do GitHub Actions também injeta a URL correta do Pages no build.
+baseURL = "https://fjlvfilho.github.io/blog-cyber/"
+locale = "pt-BR"
+defaultContentLanguage = "pt-br"
+title = "Francisco Jair Lobo"
+theme = "shieldnotes"
+enableRobotsTXT = true
+enableGitInfo = false
+summaryLength = 28
+paginate = 9
+
+[params]
+  description = "Cyber & Proteção de Dados — DLP, CASB/SSE e Microsoft Purview na prática, por Francisco Jair Lobo."
+  author = "Francisco Jair Lobo"
+  authorRole = "Analista de Segurança da Informação · DLP, CASB/SSE e Proteção de Dados"
+  authorBio = "Atuação com Microsoft Purview, Netskope, Forcepoint, Zscaler e Proofpoint em ambientes on-premises, cloud e híbridos. Em preparação para a Microsoft SC-401."
+  # Links sociais.
+  linkedin = "https://www.linkedin.com/in/ffranciscolobo/"
+  github = "https://github.com/fjlvfilho"
+  heroImage = "images/hero.png"
+  ogImage = "images/hero.png"
+  showReadingTime = true
+  showToc = true
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML", "RSS"]
+  term = ["HTML", "RSS"]
+
+[outputFormats.JSON]
+  mediaType = "application/json"
+  baseName = "index"
+  isPlainText = true
+  notAlternative = true
+
+[markup]
+  [markup.highlight]
+    style = "dracula"
+    noClasses = true
+    lineNos = false
+    tabWidth = 2
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+    ordered = false
+
+[related]
+  threshold = 60
+  includeNewer = true
+  [[related.indices]]
+    name = "tags"
+    weight = 100
+  [[related.indices]]
+    name = "categories"
+    weight = 80
+  [[related.indices]]
+    name = "date"
+    weight = 10
+
+[[menu.main]]
+  name = "Início"
+  url = "/"
+  weight = 10
+[[menu.main]]
+  name = "Artigos"
+  url = "/artigos/"
+  weight = 20
+[[menu.main]]
+  name = "Sobre"
+  url = "/sobre/"
+  weight = 30

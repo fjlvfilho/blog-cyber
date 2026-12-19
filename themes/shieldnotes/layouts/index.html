@@ -1,0 +1,44 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">$ whoami — analista de segurança</p>
+    <h1>Cyber e proteção de dados, <span class="accent">sem enrolação.</span></h1>
+    <p class="lead">{{ .Site.Params.description }} DLP, CASB/SSE, Microsoft Purview, endpoint e a preparação para a SC-401, escritos a partir da operação real.</p>
+    <p class="hero-actions">
+      <a class="btn btn-primary" href="{{ "artigos/" | relURL }}">Ler os artigos</a>
+      <a class="btn" href="{{ .Site.Params.linkedin }}" target="_blank" rel="noopener">Conectar no LinkedIn</a>
+    </p>
+  </div>
+  <figure class="hero-media">
+    <img src="{{ .Site.Params.heroImage | relURL }}" alt="Escudo digital com cadeado em linhas luminosas azuis sobre fundo escuro" width="1584" height="396" loading="eager">
+  </figure>
+</section>
+
+<section class="home-grid" aria-label="Artigos recentes e sobre o autor">
+  <div>
+    <h2 class="section-title">Artigos recentes</h2>
+    <div class="card-grid">
+      {{ range first 6 (where .Site.RegularPages "Section" "artigos") }}
+        {{ partial "post-card.html" . }}
+      {{ end }}
+    </div>
+    <p><a href="{{ "artigos/" | relURL }}">Ver todos os artigos →</a></p>
+  </div>
+  <aside class="sidebar">
+    <section class="panel author-panel" aria-label="Sobre o autor">
+      <h2>{{ .Site.Params.author }}</h2>
+      <p class="author-role">{{ .Site.Params.authorRole }}</p>
+      <p>{{ .Site.Params.authorBio }}</p>
+      <p><a href="{{ "sobre/" | relURL }}">Mais sobre mim</a> · <a href="{{ .Site.Params.linkedin }}" target="_blank" rel="noopener">LinkedIn</a></p>
+    </section>
+    <section class="panel" aria-label="Temas">
+      <h2>Temas</h2>
+      <ul class="tag-list">
+        {{ range .Site.Taxonomies.tags.ByCount }}
+        <li><a href="{{ .Page.RelPermalink }}">#{{ .Page.Title }} ({{ .Count }})</a></li>
+        {{ end }}
+      </ul>
+    </section>
+  </aside>
+</section>
+{{ end }}

@@ -1,0 +1,17 @@
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <strong>{{ .Site.Title }}</strong>
+      <p>{{ .Site.Params.description }}</p>
+    </div>
+    <nav aria-label="Links do rodapé">
+      <a href="{{ .Site.Params.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="{{ .Site.Params.github }}" target="_blank" rel="noopener">GitHub</a>
+      <a href="{{ "index.xml" | relURL }}">RSS</a>
+      <a href="{{ "tags/" | relURL }}">Tags</a>
+      <a href="{{ "categories/" | relURL }}">Categorias</a>
+    </nav>
+    <p class="copyright">© {{ now.Year }} {{ .Site.Params.author }} · Feito com <a href="https://gohugo.io" target="_blank" rel="noopener">Hugo</a> e o tema ShieldNotes.</p>
+  </div>
+</footer>
+<script src="{{ "js/main.js" | relURL }}" defer></script>

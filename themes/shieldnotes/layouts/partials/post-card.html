@@ -1,0 +1,14 @@
+<article class="card">
+  <p class="card-meta">
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02/01/2006" }}</time>
+    <span aria-hidden="true">·</span> {{ .ReadingTime }} min de leitura
+    {{ with .Params.categories }}<span aria-hidden="true">·</span> {{ index . 0 }}{{ end }}
+  </p>
+  <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+  <p>{{ .Description | default .Summary }}</p>
+  {{ with .Params.tags }}
+  <ul class="tag-list" aria-label="Tags">
+    {{ range first 4 . }}<li><a href="{{ printf "tags/%s/" (. | urlize) | relURL }}">#{{ . }}</a></li>{{ end }}
+  </ul>
+  {{ end }}
+</article>

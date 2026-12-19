@@ -1,0 +1,11 @@
+name = "ShieldNotes"
+license = "MIT"
+licenselink = "https://github.com/SEU-USUARIO/blog-cyber/blob/main/LICENSE"
+description = "Tema Hugo próprio, dark-first e sem dependências, para blogs de cyber e proteção de dados."
+homepage = "https://github.com/SEU-USUARIO/blog-cyber"
+tags = ["blog", "cybersecurity", "dark", "minimal", "responsive"]
+features = ["dark mode", "search", "toc", "rss", "seo"]
+min_version = "0.120.0"
+
+[author]
+  name = "Francisco Jair Lobo"

@@ -1,0 +1,13 @@
+{{ define "main" }}
+<header class="page-head">
+  <h1>{{ .Title }}</h1>
+  {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+  {{ with .Content }}<div>{{ . }}</div>{{ end }}
+</header>
+<div class="card-grid">
+  {{ range .Paginator.Pages }}
+    {{ partial "post-card.html" . }}
+  {{ end }}
+</div>
+{{ template "_internal/pagination.html" . }}
+{{ end }}

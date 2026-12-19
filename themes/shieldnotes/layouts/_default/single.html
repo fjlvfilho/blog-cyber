@@ -1,0 +1,51 @@
+{{ define "main" }}
+{{ $isPost := eq .Section "artigos" }}
+<article class="article">
+  <header class="article-head">
+    {{ if $isPost }}
+    <p class="card-meta">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02/01/2006" }}</time>
+      <span aria-hidden="true">·</span> {{ .ReadingTime }} min de leitura
+      <span aria-hidden="true">·</span> {{ .WordCount }} palavras
+    </p>
+    {{ end }}
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+    {{ with .Params.tags }}
+    <ul class="tag-list" aria-label="Tags">
+      {{ range . }}<li><a href="{{ printf "tags/%s/" (. | urlize) | relURL }}">#{{ . }}</a></li>{{ end }}
+    </ul>
+    {{ end }}
+  </header>
+
+  {{ if and $isPost .Site.Params.showToc .TableOfContents }}
+  <details class="toc" open>
+    <summary>Neste artigo</summary>
+    {{ .TableOfContents }}
+  </details>
+  {{ end }}
+
+  <div class="article-body">
+    {{ .Content }}
+  </div>
+
+  {{ if $isPost }}
+  <footer class="article-foot">
+    <section class="panel author-panel" aria-label="Sobre o autor">
+      <h2>Escrito por {{ .Site.Params.author }}</h2>
+      <p>{{ .Site.Params.authorBio }}</p>
+      <p><a href="{{ .Site.Params.linkedin }}" target="_blank" rel="noopener">Conectar no LinkedIn</a> · <a href="{{ "sobre/" | relURL }}">Sobre</a></p>
+    </section>
+    {{ $related := .Site.RegularPages.Related . | first 3 }}
+    {{ with $related }}
+    <section aria-label="Artigos relacionados">
+      <h2 class="section-title">Continue lendo</h2>
+      <div class="card-grid">
+        {{ range . }}{{ partial "post-card.html" . }}{{ end }}
+      </div>
+    </section>
+    {{ end }}
+  </footer>
+  {{ end }}
+</article>
+{{ end }}
