@@ -33,6 +33,8 @@ jobs:
       - name: Instalar Hugo (versão fixada)
         run: |
           wget -O /tmp/hugo.tar.gz "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz"
+          wget -O /tmp/hugo_checksums.txt "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_${HUGO_VERSION}_checksums.txt"
+          grep "hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz" /tmp/hugo_checksums.txt | sed 's#  .*#  /tmp/hugo.tar.gz#' | sha256sum --check -
           mkdir -p /tmp/hugo
           tar -xzf /tmp/hugo.tar.gz -C /tmp/hugo
           sudo install /tmp/hugo/hugo /usr/local/bin/hugo

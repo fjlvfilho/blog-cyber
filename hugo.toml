@@ -55,7 +55,7 @@ paginate = 9
     lineNos = false
     tabWidth = 2
   [markup.goldmark.renderer]
-    unsafe = true
+    unsafe = false
   [markup.tableOfContents]
     startLevel = 2
     endLevel = 3
