@@ -27,8 +27,7 @@ paginate = 9
   # Links sociais.
   linkedin = "https://www.linkedin.com/in/ffranciscolobo/"
   github = "https://github.com/fjlvfilho"
-  heroImage = "images/hero.png"
-  ogImage = "images/hero.png"
+  ogImage = "images/og.jpg"
   showReadingTime = true
   showToc = true
 
