@@ -21,6 +21,6 @@ Também tenho conhecimentos em **EDR, EPP, Cloud Security e resposta a incidente
 
 Atualmente estudo para a certificação **Microsoft SC-401 — Information Security Administrator Associate**, com foco em Information Protection, Endpoint DLP, retenção e Insider Risk Management no Microsoft Purview.
 
-Criei este blog para compartilhar o que aprendo ao estudar e trabalhar com cyber. Se você também trabalha — ou quer trabalhar — com proteção de dados, espero que os textos ajudem.
+Criei este blog para compartilhar o que aprendo ao estudar e trabalhar com cyber. Se você também trabalha ou quer trabalhar com proteção de dados, espero que os textos ajudem.
 
 [Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/ffranciscolobo/)
