@@ -1,7 +1,7 @@
 ---
 title: "Da operação de DLP à SC-401: meu plano de preparação"
 date: 2026-12-19
-draft: false
+draft: true
 description: "Como estou usando a experiência prática com DLP, CASB/SSE e Purview para me preparar para a Microsoft SC-401 sem começar do zero."
 tags: ["SC-401", "Microsoft Purview", "DLP", "Certificação", "Carreira"]
 categories: ["Certificação"]

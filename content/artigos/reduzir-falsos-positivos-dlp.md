@@ -1,7 +1,7 @@
 ---
 title: "Como reduzir falsos positivos em DLP sem abrir brecha"
 date: 2026-12-17
-draft: false
+draft: true
 description: "Falso positivo em excesso mata a credibilidade do programa de DLP. Um método prático de ajuste fino: classificação, contexto, exceções e monitoramento contínuo."
 tags: ["DLP", "Falso Positivo", "Proteção de Dados", "Microsoft Purview", "Endpoint"]
 categories: ["Proteção de Dados"]

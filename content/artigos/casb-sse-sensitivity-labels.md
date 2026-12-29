@@ -1,7 +1,7 @@
 ---
 title: "CASB/SSE + Sensitivity Labels: a integração que faz o DLP funcionar na nuvem"
 date: 2026-12-15
-draft: false
+draft: true
 description: "Rótulo de confidencialidade sem enforcement vira etiqueta decorativa. Como a integração entre CASB/SSE e MIP/Sensitivity Labels protege dados em SaaS, web e endpoint."
 tags: ["CASB", "SSE", "Sensitivity Labels", "MIP", "Microsoft Purview", "SaaS"]
 categories: ["Proteção de Dados"]
