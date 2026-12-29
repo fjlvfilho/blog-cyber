@@ -14,7 +14,11 @@ Assim como acontece com toda nova linguagem de programação que aprendemos ou c
 
 Bom, eu sempre gostei de compartilhar conhecimento, seja no trabalho ou na vida particular. Ao sair de um layoff, entendi que esse propósito ficou ainda mais fortalecido. Afinal, nada melhor do que transformar uma coisa ruim em algo bom. :D
 
+Por isso, tirei do papel a vontade de crir um blog técnico.
+
 Além disso, gosto de pensar neste site como meu caderno de estudos: um lugar para registrar o que estou estudando e os projetos que estou desenvolvendo, dividindo aprendizados e erros pelo caminho.
 
-Não me sinto nenhum guru de tecnologia, muito menos alguém que detém todo o conhecimento sobre cyber. Sou apenas uma pessoa que gostaria de ajudar outras pessoas.
+Não me sinto nenhum guru de tecnologia, muito menos alguém que detém todo o conhecimento sobre cyber e nem tenho pretensões de ser. Esse era o meu receio antes de criar este site: muitas vezes, sentimos que compartilhar conhecimento dessa forma está fora do nosso alcance. No entanto, isso é apenas uma barreira que precisa ser vencida.
+
+E eu vou vencer a minha.
 
