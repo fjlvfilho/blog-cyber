@@ -1,23 +1,26 @@
 ---
 title: "Sobre"
-description: "Analista de segurança da informação com atuação em DLP, CASB/SSE, governança e proteção de dados."
+description: "Francisco Jair Lobo, analista de segurança da informação. DLP, CASB/SSE, Microsoft Purview, EDR, EPP, Cloud Security e resposta a incidentes."
 ---
 
-Sou **Francisco Jair Lobo**, analista de segurança da informação com atuação em **Data Loss Prevention (DLP), CASB/SSE, governança e proteção de dados** em ambientes corporativos complexos.
+Sou **Francisco Jair Lobo**, analista de segurança da informação. Trabalho com proteção de dados: DLP, CASB/SSE e governança, em ambientes on-premises, cloud e híbridos.
 
-Tenho experiência prática na administração e troubleshooting de soluções como **Microsoft Purview, Netskope, Forcepoint, Zscaler e Proofpoint**, em arquiteturas on-premises, cloud e híbridas.
+No dia a dia, administro e resolvo problemas em ferramentas como **Microsoft Purview, Netskope, Forcepoint, Zscaler e Proofpoint**. Cuido de políticas para endpoint, web, e-mail, aplicações SaaS e dispositivos removíveis, integro CASB/SSE com classificação de dados (MIP / Sensitivity Labels) e ajusto as regras para reduzir falsos positivos sem abrir brecha.
 
-Minha atuação inclui:
+Também tenho conhecimentos em **EDR, EPP, Cloud Security e resposta a incidentes**. São áreas que se conectam ao meu trabalho: investigar um alerta, entender se algum dado saiu, conter o problema e registrar o que aconteceu para apoiar compliance e LGPD.
 
-- Criação e otimização de políticas de DLP baseadas em classificação e sensibilidade de dados
-- Controles para endpoint, web, e-mail, aplicações SaaS e dispositivos removíveis
-- Integração entre CASB/SSE e classificação de dados com MIP / Sensitivity Labels
-- Investigação e resposta a incidentes de exfiltração de dados
-- Ajustes finos para redução de falsos positivos e melhoria da experiência do usuário
-- Documentação técnica, relatórios de governança e apoio a compliance e LGPD
+## Áreas de atuação
 
-Atualmente estou me preparando para a certificação **Microsoft SC-401 — Information Security Administrator Associate**, aprofundando Information Protection, Endpoint DLP, retenção, Insider Risk Management e proteção de dados usados por IA no ecossistema Microsoft Purview.
+- Data Loss Prevention (DLP) e Endpoint DLP
+- CASB, SSE/SASE e proteção de dados em SaaS
+- Microsoft Purview e Sensitivity Labels
+- EDR e EPP (proteção de endpoint)
+- Cloud Security
+- Resposta a incidentes e investigação de exfiltração de dados
+- Governança, documentação técnica e LGPD
 
-Este blog é o meu caderno público de campo: o que aprendo operando proteção de dados, escrito de forma prática para quem também trabalha — ou quer trabalhar — com cyber e data protection.
+Atualmente estudo para a certificação **Microsoft SC-401 — Information Security Administrator Associate**, com foco em Information Protection, Endpoint DLP, retenção e Insider Risk Management no Microsoft Purview.
+
+Criei este blog para compartilhar o que aprendo ao estudar e trabalhar com cyber. Se você também trabalha — ou quer trabalhar — com proteção de dados, espero que os textos ajudem.
 
 [Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/ffranciscolobo/)
